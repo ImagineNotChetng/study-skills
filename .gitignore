@@ -1,0 +1,6 @@
+# Learner memory: personal data, never published
+memory/
+# Generated study pages, converted sources and live logs
+study/
+__pycache__/
+node_modules/
