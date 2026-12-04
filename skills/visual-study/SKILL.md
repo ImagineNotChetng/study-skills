@@ -23,9 +23,9 @@ description: >-
 - Every fact comes from the material. Check every answer by hand before you put it in a question;
   a wrong answer key teaches the wrong thing the night before an exam.
 - Calculator: when a step can be found or checked on a calculator and the exam allows one, give
-  the exact keystrokes for the learner's model (in `memory/profile.md`; ask when it is not there), in
-  the chat and as a `calc` box in the page. Keys and limits per model are in
-  `references/calculator.md`; read it before writing any keystroke.
+  the exact keystrokes for the learner's model, in the chat and as a `calc` box in the page. The keys
+  are in `memory/calculator.md`; read it before writing any keystroke. When that file is missing,
+  first follow "Set up the learner's calculator" in `references/calculator.md`.
 - Chat replies are short. Structured questions and choices go in a plain text HTML page, not the
   terminal. Motivate by showing the old skill under the new topic, not by cheering.
 - Memory lives in `memory/` (gitignored, personal data). Read `memory/profile.md` and the topic file
@@ -34,9 +34,10 @@ description: >-
 ## Workflow
 
 1. **Memory.** Read `memory/profile.md` and `memory/courses/<course>/<topic>.md`. Create them from
-   `assets/memory-template/` when missing, and on first use ask for the language, calculator model
-   and exam conditions. When the learner's level on the topic is unknown, ask at
-   most 3 short questions, in a text HTML page.
+   `assets/memory-template/` when missing. Ask for the language and exam conditions when the profile
+   leaves them empty. When `memory/calculator.md` is missing, set up the calculator
+   (`references/calculator.md`). When the learner's level on the topic is unknown, ask at most 3
+   short questions, in a text HTML page.
 2. **Material.** Convert to text into `<study-dir>/_sources/`: text PDFs with
    `pdftotext -layout <pdf> <out>.txt` (MarkItDown broke fractions on LaTeX PDFs); Office files and
    HTML with `uvx markitdown`. Pages with handwriting or figures: render with `pdftoppm` and read the
@@ -70,7 +71,7 @@ description: >-
 - `references/design.md`: size scaling, look, motion, animation button. Read before editing the template.
 - `references/live-mode.md`: server, signals, what to change for each signal.
 - `references/page-format.md`: `window.PAGE` format and screen types.
-- `references/calculator.md`: verified keystrokes per calculator model.
+- `references/calculator.md`: how to set up and use the learner's calculator.
 - `assets/template.html`: the page engine. `assets/vendor/katex/`: KaTeX 0.19.1 (MIT).
 - `scripts/build_page.py`, `scripts/serve.py` (Python standard library, run with `uv run`),
   `scripts/check_page.mjs` (optional, needs Playwright).

@@ -10,7 +10,7 @@ window.PAGE = {
   title: 'Shown in the top bar',
   endTitle: 'Shown on the end screen',
   recipe: R`HTML summary shown at the end (the method to memorize)`,
-  calculator: 'Casio fx-300ES PLUS 2nd ed.',   // shown on every calc box; from the learner profile
+  calculator: 'Brand and model',   // shown on every calc box; from the learner profile
   screens: [ /* in order */ ]
 };
 ```
@@ -30,7 +30,7 @@ by the agent in live mode, shown as "Ayuda añadida") and `updated` (short note 
 
 `calc` (on a steps line or a `text` screen): `{ keys: '[SHIFT] [tan] 1 [)] [=]', note: '...' }`.
 Words in brackets render as key caps; the note is HTML with math. Take
-keystrokes only from `references/calculator.md`. Do not put a `calc` box on a question screen
+keystrokes only from `memory/calculator.md`. Do not put a `calc` box on a question screen
 before it is answered: it gives the answer away.
 
 Angle keys: `0`, `pi/6`, `pi/4`, `pi/3`, `pi/2`, `2pi/3`, `3pi/4`, `5pi/6`, `pi`, `7pi/6`,

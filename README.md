@@ -17,6 +17,8 @@ Tell your coding agent:
 
 > Install the skills from https://github.com/ImagineNotChetng/study-skills by following its README.
 
+The agent asks which calculator you use, looks up its manual and saves the keys.
+
 ### Steps for the agent
 
 1. Clone the repository to a permanent folder, for example `~/.agents/study-skills`. If it is
@@ -40,13 +42,17 @@ Tell your coding agent:
    - Required: [uv](https://docs.astral.sh/uv/), or Python 3.10 or newer (the build scripts use
      only the standard library, so `python3` can replace `uv run`).
    - Optional: `pdftotext` (poppler) to read PDF files.
-4. Test the install. This command must report the file it wrote:
+4. **Set up the calculator.** Ask the user which calculator they use, then follow "Set up the
+   learner's calculator" in `skills/visual-study/references/calculator.md`: search the web for the
+   official manual of that model and save its keys in the skill. Do not finish the install without
+   asking this question.
+5. Test the install. This command must report the file it wrote:
 
    ```sh
    cd ~/.agents/study-skills/skills/step-visual
    uv run scripts/build.py examples/factor-comun.js /tmp/factor-comun.html
    ```
-5. Tell the user to start a new agent session so the skills load.
+6. Tell the user to start a new agent session so the skills load.
 
 ## Use
 
@@ -58,9 +64,9 @@ Open your agent in a folder with your class files and say, for example:
 
 ## Your data
 
-`visual-study` keeps notes about how you learn in `skills/visual-study/memory/` on your
-computer. Git ignores that folder. The optional live mode runs a server that only listens on your
-own computer (`127.0.0.1`).
+`visual-study` keeps your calculator keys and notes about how you learn in
+`skills/visual-study/memory/` on your computer. Git ignores that folder. The optional live mode
+runs a server that only listens on your own computer (`127.0.0.1`).
 
 ## License
 

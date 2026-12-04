@@ -1,47 +1,36 @@
 # Calculator: give exact keystrokes for the learner's model
 
 Read this when a step can be done or checked on a calculator (math, chemistry, physics) and the
-exam allows one. The learner's model is in `memory/profile.md`. Give keystrokes for that model,
-in the chat and in the page (`calc` field, see `references/page-format.md`). Never give generic
-"use inverse tangent" advice when the model is known.
+exam allows one, and when you set up the skill. The keystrokes for the learner's model are in
+`memory/calculator.md`. Give keystrokes for that model, in the chat and in the page (`calc` field,
+see `references/page-format.md`). Never give generic "use inverse tangent" advice when the model is
+known.
 
-When the exam asks for exact values and shown work, present the calculator as a way to find or check a
-value, never as the answer itself.
+When the exam asks for exact values and shown work, present the calculator as a way to find or check
+a value, never as the answer itself.
 
-## Casio fx-300ES PLUS 2nd edition
+## Set up the learner's calculator
 
-Source: Casio fx-300ES PLUS (2nd edition / NATURAL-V.P.A.M.) User's Guide, 2024
-(casio.com manual `fx-300ESPLUS_EN.pdf`), pages 12, 22 and 37, read 2026-11-30.
+Do this at install time, or on first use when `memory/calculator.md` is missing. Also do it when the
+learner changes calculator. Paths are inside the `visual-study` folder.
 
-| To do this | Press | Notes |
-|---|---|---|
-| Normal calculations | `MODE` `1` (COMP) | Default mode. |
-| Open setup | `SHIFT` `MODE` (SETUP) | Screen 1: 1 MthIO, 2 LineIO, 3 Deg, 4 Rad, 5 Gra, 6 Fix, 7 Sci, 8 Norm. |
-| Radians | `SHIFT` `MODE` `4` | Use for angles in π. Check the R indicator at the top. |
-| Degrees | `SHIFT` `MODE` `3` | Use for angles in °. Default is Deg. |
-| Natural display (fractions, √, π as on paper) | `SHIFT` `MODE` `1` `1` (MthIO, MathO) | |
-| π | `SHIFT` `×10ˣ` | |
-| Fraction, π form or √ form, and decimal | `S⇔D` | Toggles the shown result. |
-| sin⁻¹, cos⁻¹, tan⁻¹ | `SHIFT` `sin`, `SHIFT` `cos`, `SHIFT` `tan` | Manual example: `SHIFT` `sin` `0.5` `)` `=` gives 30 in Deg. |
+1. Ask the learner, in their language: "Which calculator do you use? Give me the brand and the exact
+   model printed on it." Wait for the answer. Never assume a model. A suffix or edition (fx-82MS,
+   fx-82ES PLUS, TI-30XS, TI-30X IIS) changes the keys, so ask again when the answer is ambiguous.
+   When the learner uses no calculator, write that in `memory/calculator.md` and stop here.
+2. Search the web for the official manual of that exact model, on the manufacturer's site. Prefer
+   the manual over forums and videos.
+3. Write `memory/calculator.md`: model, manual link, date read, then a table "To do this | Press |
+   Notes" for what the learner's courses need: modes, degrees and radians, fractions and switching
+   between exact and decimal results, powers and roots, inverse trigonometry, logarithms, scientific
+   notation, memory, and the equation solver, matrices or statistics when the model has them. Say what
+   the model cannot do. Write each key as `[NAME]`, with no spaces inside the brackets, which is the
+   format of the page's `calc` boxes.
+4. Take every keystroke from the manual. Mark anything you could not verify as "not verified". When
+   you cannot find the manual or have no web access, say so and ask for a PDF or photos of the
+   manual; do not guess keys.
+5. Write the model in `memory/profile.md` (create it from `assets/memory-template/profile.md` when
+   missing).
+6. Tell the learner which model you saved and what is not verified.
 
-Modes available: COMP, STAT, TABLE only. It has no equation or system solver and no matrices: for
-linear systems, the calculator only does the arithmetic of each row operation or checks a
-solution by substituting it.
-
-### Patterns that work on this model
-
-- In natural display, `√` opens a root template; press `►` to leave it before typing more
-  (manual p. 22: `(` `√` `2` `►` `+` `2` `)` ...).
-- Reference angle in radians as a multiple of π: in Rad, `SHIFT` `tan` `1` `÷` `√` `3` `►` `)` `=`
-  gives the angle (as π form or a decimal such as 0.5235987756). If it is a decimal, press `÷`
-  `SHIFT` `×10ˣ` (π) `=`: the result `1/6` means the angle is π/6. This division step is reliable;
-  whether the first result already shows π form was not checked on the device, so teach the
-  division as the sure way.
-- Check an exact value: in Rad, `sin` `SHIFT` `×10ˣ` `÷` `6` `)` `=` gives 1/2 (natural display).
-- Check a solution of a system: compute each left side with the found values and compare with the
-  right side.
-
-## Other models
-
-When the profile names another model, find its official manual, verify each keystroke from it,
-add a section here with the source and date, and mark anything you could not verify.
+When a later page needs a key that the file does not have, look it up in the same manual and add it.
